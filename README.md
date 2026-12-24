@@ -16,7 +16,7 @@ New customers generate approximately **$12M, or 40%, of total revenue**, while a
 
 Revenue is also concentrated among **customers ages 18–34**, while the highest-revenue brand contributes approximately **$8.5M, or 28%, of total revenue**, creating additional concentration risk.
 
-![Sales by Age, Gender, and Income](https://github.com/namvien94/customer-retention-vs-acquisition/blob/main/images/sales-by-age-gender-and-income.png?raw=true)
+![Sales by Age, Gender, and Income](images/sales-by-age-gender-and-income.png)
 
 ## Explore the Dashboard
 
@@ -24,9 +24,9 @@ Two linked Tableau dashboards provide interactive sales and customer demographic
 
 🔗 [View live dashboard on Tableau Public](https://public.tableau.com/views/CustomerSalesPerformanceAnalysis/SalesDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-![Sales Dashboard](https://github.com/namvien94/customer-retention-vs-acquisition/blob/main/images/sales-dashboard.png?raw=true)
+![Sales Dashboard](images/sales-dashboard.png)
 
-![Customer Dashboard](https://github.com/namvien94/customer-retention-vs-acquisition/blob/main/images/customer-dashboard.png?raw=true)
+![Customer Dashboard](images/customer-dashboard.png)
 
 ## Recommended Actions
 
@@ -36,7 +36,7 @@ New customers generate **$12M, or 40% of revenue**, while average sales per cust
 
 Test loyalty, bundling, or cross-sell offers for existing customers and measure changes in **average sales per customer and incremental revenue**.  
 
-![Average Sales Per Customer](https://github.com/namvien94/customer-retention-vs-acquisition/blob/main/images/average-sales-per-customer.png?raw=true)
+![Average Sales Per Customer](images/average-sales-per-customer.png)
 
 ### 2. Reduce revenue concentration risk
 
@@ -44,7 +44,7 @@ Customers ages 18–34 account for the large majority of revenue, creating expos
 
 Test targeted campaigns for underrepresented groups, particularly **ages 35–54**, and measure acquisition, conversion, and incremental revenue before scaling.
 
-![Sales by Age, Gender, and Income 35-54](https://github.com/namvien94/customer-retention-vs-acquisition/blob/main/images/sales-by-age-gender-and-income-35-54.png?raw=true)
+![Sales by Age, Gender, and Income 35-54](images/sales-by-age-gender-and-income-35-54.png)
 
 ### 3. Target acquisition efforts during seasonal revenue dips
 
@@ -52,7 +52,7 @@ Revenue declines in weaker months align with **lower customer counts rather than
 
 Test targeted acquisition campaigns during these periods and measure incremental customers and revenue before considering pricing or product changes.
 
-![Sales vs. Customers](https://github.com/namvien94/customer-retention-vs-acquisition/blob/main/images/sales-customers.png?raw=true)
+![Sales vs. Customers](images/sales-customers.png)
 
 ### 4. Reduce brand concentration risk
 
@@ -60,7 +60,7 @@ The highest-revenue brand generates approximately **$8.5M, or 28% of total reven
 
 Test growth opportunities among **next-tier brands** through targeted merchandising or promotions and monitor changes in revenue concentration.
 
-![Top Brands](https://github.com/namvien94/customer-retention-vs-acquisition/blob/main/images/top-brands.png?raw=true)
+![Top Brands](images/top-brands.png)
 
 ## How I Built It
 
