@@ -62,6 +62,10 @@ Test growth opportunities among **next-tier brands** through targeted merchandis
 
 ![Top Brands](images/top-brands.png)
 
+## Limitations & Next Validation
+
+Similar average spending across customer segments does not rule out differences in spending distributions. Compare median spending, percentiles, and repeat-purchase behavior by customer type. The revenue contribution of new customers alone does not establish which strategy is more cost-effective; compare incremental revenue, retention, and campaign costs using suitable comparison groups before reallocating budget.
+
 ## How I Built It
 
 - **SQL:** Joined customer and transaction data and used aggregations, CASE WHEN logic, CTEs, and window functions including RANK() and LAG() to analyze customer segments, brand performance, and month-over-month trends.
